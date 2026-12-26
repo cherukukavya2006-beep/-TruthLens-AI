@@ -1,0 +1,6 @@
+{
+  "name": "TruthLens AI",
+  "description": "Fake News Detection Browser Extension and Web Dashboard",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

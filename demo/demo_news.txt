@@ -1,0 +1,15 @@
+========================================================
+TRUTHLENS AI - DEMO TEST CLAIMS & ARTICLES
+========================================================
+
+--- EXAMPLE 1: Suspicious / Misleading Claim (Clickbait / Conspiratorial) ---
+Title: BREAKING NEWS: 100% Guaranteed Secret Miracle Cure Discovered!
+Text: BREAKING NEWS: 100% guaranteed secret miracle cure discovered that eliminates all diseases instantly! Everyone must share this shocking discovery before it gets deleted! They don't want you to know the truth is being hidden by mainstream media!
+
+--- EXAMPLE 2: Likely Reliable Informational Article (Objective / Journalistic) ---
+Title: Global Economic Summit Concludes with Monetary Policy Agreements
+Text: Global central banks announced coordinated monetary policy adjustments to stabilize inflation rates following quarterly economic reports. Researchers and financial analysts discussed renewable energy efficiency gains and public transportation investments during the three-day conference.
+
+--- EXAMPLE 3: Borderline / Needs Verification Claim (Vague Attribution) ---
+Title: Officials Report Potential Adjustments to Metropolitan Transport Schedules
+Text: City transport officials confirmed that preliminary evaluations are underway regarding weekend subway maintenance schedules. Commuters are advised to check official transit notices for updates prior to traveling.

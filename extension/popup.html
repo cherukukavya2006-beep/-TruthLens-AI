@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TruthLens AI</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo-area">
+        <div class="logo-icon">TL</div>
+        <div>
+          <h1>TruthLens AI</h1>
+          <p class="tagline">Check before you trust.</p>
+        </div>
+      </div>
+      <div id="backend-status" class="status-badge online" title="Ready">●</div>
+    </header>
+
+    <!-- Page Info -->
+    <section class="card">
+      <div class="card-title">Current Webpage</div>
+      <div id="page-title" class="page-title-text">Loading page...</div>
+      <div id="page-domain" class="page-domain-text">Detecting domain...</div>
+    </section>
+
+    <!-- Action Buttons -->
+    <button id="btn-analyze-page" class="btn btn-primary">
+      ⚡ Analyze This Webpage
+    </button>
+
+    <!-- Quick Text Check -->
+    <section class="card">
+      <div class="card-title">Or Paste News Claim</div>
+      <textarea id="quick-input" placeholder="Paste headline, article, or claim here..."></textarea>
+      <button id="btn-check-credibility" class="btn btn-secondary" style="margin-top: 8px; width: 100%;">Check Credibility</button>
+    </section>
+
+    <!-- Loading -->
+    <div id="loading-spinner" class="loading-container hidden">
+      <div class="spinner"></div>
+      <p>Analyzing news content...</p>
+    </div>
+
+    <!-- Results -->
+    <div id="results-container" class="results-container hidden">
+      <div class="card result-card">
+        <div class="result-header">
+          <div>
+            <div id="res-badge" class="badge reliable">LIKELY RELIABLE</div>
+          </div>
+          <div class="score-box">
+            <span id="res-score">95</span><span style="font-size:12px;">/100</span>
+          </div>
+        </div>
+
+        <div style="margin-top: 10px;">
+          <div class="card-title">Why did TruthLens AI say this?</div>
+          <p id="res-explanation" class="explanation-text">--</p>
+        </div>
+
+        <div id="claims-section" class="hidden" style="margin-top: 10px;">
+          <div class="card-title" style="color: #b45309;">Suspicious Phrases Found</div>
+          <div id="res-claims-list" class="claims-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>TruthLens AI • Light Green Theme</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
